@@ -1,0 +1,31 @@
+obj//home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../src/app/SDCardLibrary/easy_player_capi.o depend/app/SDCardLibrary/easy_player_capi.d : \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../src/app/SDCardLibrary/easy_player_capi.cpp \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../src/app/SDCardLibrary/easy_player_capi.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../src/app/SDCardLibrary/EasyPlayer.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_comm_sys.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/utils/plat_type.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/libbaselist/base_list_type.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/utils/plat_errno.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_comm_video.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/utils/plat_defines.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_comm_vo.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_common.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_comm_video.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/media/include/utils/tsemaphore.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/framework/include/media/player/EyeseePlayer.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/framework/include/utils/CallbackDispatcher.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/utils/plat_math.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/utils/plat_type.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/framework/include/utils/Errors.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/framework/include/utils/Thread.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/framework/include/utils/Mutex.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/framework/include/utils/Errors.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/framework/include/utils/Condition.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/framework/include/utils/CMediaMemory.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/framework/include/utils/EyeseeMessageQueue.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_common.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_comm_demux.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_comm_vdec.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_comm_adec.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_comm_aio.h \
+ /home/hyby/Desktop/mygithub/v853-motor-withCursor/v853-motor/runcarplay/prj/linux/../../../external/aw_pack_src/lib_aw/include/eyesee-mpp/middleware/include/media/mm_comm_clock.h
